@@ -6,7 +6,7 @@
 * Microsoft SQL Server 2005 or above
 
 ## Getting latest source code
-#### Checkout the latest code
+##### Checkout the latest code
 In order to obtain the source code you need to become familiar with Git (see <http://progit.org/book/> ) and Github (see <http://help.github.com/>) and you need to have Git installed on your local machine. You can obtain the source code from Github and start a contributor environment by following the these steps on your local machine:
 
 1. Go to https://github.com/ forlab/ForLAB
